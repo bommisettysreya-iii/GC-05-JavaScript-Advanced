@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS-13 Signature Builder</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script&family=Great+Vibes&family=Satisfy&family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Signature Builder</h1>
+
+        <!-- User Name Input -->
+        <input
+            type="text"
+            id="nameInput"
+            placeholder="Enter your full name"
+            oninput="updateSignature()"
+        >
+
+        <!-- Font Selector -->
+        <select id="fontSelect" onchange="updateSignature()">
+            <option value="pacifico">Pacifico</option>
+            <option value="dancing">Dancing Script</option>
+            <option value="vibes">Great Vibes</option>
+            <option value="satisfy">Satisfy</option>
+            <option value="allura">Allura</option>
+        </select>
+
+        <!-- Live Preview -->
+        <h3>Full Name Signature</h3>
+        <div id="fullSignature" class="signature"></div>
+
+        <h3>Short Name Signature</h3>
+        <div id="shortSignature" class="signature"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

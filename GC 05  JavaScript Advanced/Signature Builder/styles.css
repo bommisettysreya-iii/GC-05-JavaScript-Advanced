@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 420px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+input, select {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.signature {
+    font-size: 36px;
+    margin: 10px 0;
+}

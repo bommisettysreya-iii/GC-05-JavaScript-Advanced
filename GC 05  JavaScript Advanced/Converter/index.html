@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS-15 Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Unit Converter</h1>
+
+        <!-- Conversion Guide -->
+        <div class="guide">
+            <h3>Conversion Codes</h3>
+            <p><b>1a</b>: Meter → Foot</p>
+            <p><b>1b</b>: Foot → Meter</p>
+            <p><b>1c</b>: Centimeter → Inch</p>
+            <p><b>1d</b>: Inch → Centimeter</p>
+            <p><b>2a</b>: Cubic Meter → Litre</p>
+            <p><b>2b</b>: Litre → Cubic Meter</p>
+            <p><b>3a</b>: Square Foot → Acre</p>
+            <p><b>3b</b>: Acre → Square Foot</p>
+        </div>
+
+        <!-- User Input -->
+        <input type="text" id="code" placeholder="Enter conversion code (e.g. 1a)">
+        <input type="number" id="value" placeholder="Enter value">
+
+        <button onclick="convert()">Convert</button>
+
+        <!-- Output -->
+        <h2 id="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
